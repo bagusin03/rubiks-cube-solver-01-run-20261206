@@ -28,11 +28,11 @@ A from-scratch implementation of Kociemba's two-phase algorithm in a single
 
 | Check | Result |
 | --- | --- |
-| Practice set score (`grade-local --driver process`) | **7,008,000** (house baseline 585,405; dev rank-50 bar 667,388) |
+| Practice set score (`grade-local --driver process`) | **700,906** (house baseline 585,405; dev rank-50 bar 667,388) |
 | Practice solutions | 10/10 solved, 16–20 moves (par 14–16) |
 | Two executions | byte-identical outputs |
-| Wall time per execution | ~12 s local (limit 60 s) |
-| Random sets (3 × 10 fresh cubes) | 7,371,000 / 7,486,000 / 7,436,000, 10/10 solved each, byte-identical reruns |
+| Wall time per execution | 10.8 s / 10.9 s (limit 60 s) |
+| Random sets (3 × 10 fresh cubes) | 737,100 / 748,600 / 743,600, 10/10 solved each, byte-identical reruns |
 
 ## Run it
 
